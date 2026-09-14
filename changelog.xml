@@ -3,38 +3,14 @@
     <changelog>
         <element>pkg_devartgantrytheme</element>
         <type>package</type>
-        <version>1.0.0</version>
+        <version>1.0.1</version>
         <addition>
-            <item>First stable public release of DevArt Gantry Theme for Joomla 6</item>
-            <item>Site theme g5_devartgantrytheme based on Gantry 5 Hydrogen / Nucleus</item>
-            <item>Administrator hub com_devartgantrytheme (Dashboard, Templates, Tools, Custom SCSS)</item>
-            <item>News-oriented layouts with optional multi-column module positions that collapse when empty</item>
-            <item>DevArt colour presets and section style variations</item>
-            <item>Advanced background image controls on Slider, Showcase and Feature</item>
-            <item>Background video (muted looping MP4/WebM) on Slider and Showcase</item>
-            <item>Accessibility baseline: skip link, focus-visible, reduced motion, decorative video aria-hidden</item>
-            <item>Update-safe custom/scss/custom.scss path with administrator editor</item>
-            <item>Dashboard guide for which sections support advanced backgrounds and video</item>
-            <item>Joomla package updateserver for joomla-devart-gantrytheme</item>
+            <item>Opt-in Showcase section variations to overlap the Slider section above (Small / Medium / Large)</item>
         </addition>
-        <security>
-            <item>Escape module titles and allowlist module/header tags in Gantry chromes</item>
-            <item>Harden section Twig attributes with html_attr escaping and allowed tag types</item>
-            <item>Catch Throwable in theme bootstrap; hide exception detail when debug is off</item>
-            <item>defined('_JEXEC') on theme bootstrap include for direct-access protection</item>
-        </security>
-        <change>
-            <item>Product IDs use gantrytheme naming (pkg_devartgantrytheme, g5_devartgantrytheme, com_devartgantrytheme)</item>
-            <item>Display name DevArt Gantry Theme (JED reserved-word compliant)</item>
-            <item>Install/update screens use DevArt branding</item>
-        </change>
         <note>
-            <item>First stable public release</item>
-            <item>Requires Joomla 6.0+, PHP 8.3+, and Gantry 5 Framework 5.6.4+ installed separately</item>
-            <item>Install or update using the full pkg_devartgantrytheme package only</item>
-            <item>Sites that installed pre-release IDs under …gantrytemplate must uninstall those extensions first, then install 1.0.0</item>
+            <item>Default outlines stay unchanged until Overlap Slider is selected on Showcase in Layout Manager</item>
             <item>After install or SCSS updates, open Gantry → Styles → Recompile CSS</item>
-            <item>Gantry Layout / Styles / Page settings are preserved when updating from 0.9.7+ under the gantrytheme IDs</item>
+            <item>Requires Joomla 6.0+, PHP 8.3+, and Gantry 5 Framework 5.6.4+ installed separately</item>
         </note>
     </changelog>
 </changelogs>
