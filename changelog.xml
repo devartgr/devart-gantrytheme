@@ -3,12 +3,13 @@
     <changelog>
         <element>pkg_devartgantrytheme</element>
         <type>package</type>
-        <version>1.0.1</version>
+        <version>1.0.2</version>
         <addition>
-            <item>Opt-in Showcase section variations to overlap the Slider section above (Small / Medium / Large)</item>
+            <item>Opt-in Feature and Subfeature section variations to overlap the previous section (Small / Medium / Large)</item>
         </addition>
         <note>
-            <item>Default outlines stay unchanged until Overlap Slider is selected on Showcase in Layout Manager</item>
+            <item>Showcase keeps Overlap Slider; Feature / Subfeature use Overlap Previous</item>
+            <item>Default outlines stay unchanged until an Overlap variation is selected in Layout Manager</item>
             <item>After install or SCSS updates, open Gantry → Styles → Recompile CSS</item>
             <item>Requires Joomla 6.0+, PHP 8.3+, and Gantry 5 Framework 5.6.4+ installed separately</item>
         </note>
