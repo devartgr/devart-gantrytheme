@@ -5,7 +5,7 @@ Minimal Gantry 5 site theme for Joomla 6, with a DevArt administrator hub for la
 ![Joomla](https://img.shields.io/badge/Joomla-6.x-blue)
 ![PHP](https://img.shields.io/badge/PHP-8.3%2B-green)
 ![Gantry](https://img.shields.io/badge/Gantry-5.6.4%2B-informational)
-![Release](https://img.shields.io/badge/Version-1.0.2-orange)
+![Release](https://img.shields.io/badge/Version-1.0.3-orange)
 ![License](https://img.shields.io/badge/License-GPLv2%2B-red)
 
 ---
@@ -22,6 +22,10 @@ The **Gantry 5 Framework** (`pkg_gantry5` **5.6.4+**) is an **external dependenc
 The theme stays minimal and Gantry-native. Rich menus and complex widgets belong in companion DevArt packages (Elements, Widgets, Slider, News, RSS, …) placed with Gantry **Module Instance** / module positions.
 
 ---
+
+## Version 1.0.3
+
+Empty optional news sections (Maintop, Mainbottom, Above, Feature, Below, Subfeature, Bottom) no longer reserve frontend space when unused. After install: Gantry → **Styles** → **Recompile CSS**.
 
 ## Version 1.0.2
 
@@ -71,10 +75,10 @@ DevArt Gantry Theme **1.0.0** is the first **stable public** release.
 
 ### Safe update
 
-- From **1.0.1**: install the 1.0.2 package ZIP (upgrade method).
-- From **1.0.0**: install the 1.0.2 package ZIP (upgrade method).
-- From **0.9.7 / 0.9.8** (`…gantrytheme` IDs): install the 1.0.2 package ZIP (upgrade method).
-- From pre-release **`…gantrytemplate`** IDs: **uninstall** the old package/template/component first, then install 1.0.2 (IDs changed; not an in-place rename).
+- From **1.0.2**: install the 1.0.3 package ZIP (upgrade method).
+- From **1.0.1** / **1.0.0**: install the 1.0.3 package ZIP (upgrade method).
+- From **0.9.7 / 0.9.8** (`…gantrytheme` IDs): install the 1.0.3 package ZIP (upgrade method).
+- From pre-release **`…gantrytemplate`** IDs: **uninstall** the old package/template/component first, then install 1.0.3 (IDs changed; not an in-place rename).
 
 After install or SCSS changes: Gantry → open the theme style → **Styles** → **Recompile CSS**.
 
@@ -96,7 +100,7 @@ Package ID: `pkg_devartgantrytheme`
 1. Install **Gantry 5 Framework** 5.6.4+ if it is not already installed.
 2. Download the latest package:
 
-[`pkg_devartgantrytheme_v1.0.2.zip`](https://github.com/devartgr/joomla-devart-gantrytheme/releases/download/v1.0.2/pkg_devartgantrytheme_v1.0.2.zip)
+[`pkg_devartgantrytheme_v1.0.3.zip`](https://github.com/devartgr/joomla-devart-gantrytheme/releases/download/v1.0.3/pkg_devartgantrytheme_v1.0.3.zip)
 
 3. Install via **System → Install → Extensions**.
 4. Set a **DevArt Gantry Theme** style as default (or assign it to menu items).

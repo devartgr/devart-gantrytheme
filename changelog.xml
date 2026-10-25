@@ -3,13 +3,11 @@
     <changelog>
         <element>pkg_devartgantrytheme</element>
         <type>package</type>
-        <version>1.0.2</version>
-        <addition>
-            <item>Opt-in Feature and Subfeature section variations to overlap the previous section (Small / Medium / Large)</item>
-        </addition>
+        <version>1.0.3</version>
+        <fix>
+            <item>Hide empty optional news sections (Maintop, Mainbottom, Above, Feature, Below, Subfeature, Bottom) so unused Module Positions leave no frontend gap</item>
+        </fix>
         <note>
-            <item>Showcase keeps Overlap Slider; Feature / Subfeature use Overlap Previous</item>
-            <item>Default outlines stay unchanged until an Overlap variation is selected in Layout Manager</item>
             <item>After install or SCSS updates, open Gantry → Styles → Recompile CSS</item>
             <item>Requires Joomla 6.0+, PHP 8.3+, and Gantry 5 Framework 5.6.4+ installed separately</item>
         </note>
