@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<updates>
+    <update>
+        <name>DevArt Gantry Theme</name>
+        <description>Minimal Gantry 5 site theme package by DevArt for Joomla 6, with an administrator hub.</description>
+        <element>pkg_devartgantrytheme</element>
+        <type>package</type>
+        <client>site</client>
+        <version>1.0.4</version>
+        <infourl title="DevArt Gantry Theme">https://github.com/devartgr/devart-gantrytheme</infourl>
+        <downloads>
+            <downloadurl type="full" format="zip">https://github.com/devartgr/devart-gantrytheme/releases/download/v1.0.4/pkg_devartgantrytheme_v1.0.4.zip</downloadurl>
+        </downloads>
+        <sha256>629480e940a6d4d996bc6c559e28fbb127e09db9dd0390352b37f9fb132b7b0e</sha256>
+        <changelogurl>https://raw.githubusercontent.com/devartgr/devart-gantrytheme/main/changelog.xml</changelogurl>
+        <tags>
+            <tag>stable</tag>
+        </tags>
+        <targetplatform name="joomla" version="6.*" />
+        <php_minimum>8.3.0</php_minimum>
+        <maintainer>Kostas Stathopoulos</maintainer>
+        <maintainerurl>https://www.devart.gr</maintainerurl>
+    </update>
+</updates>

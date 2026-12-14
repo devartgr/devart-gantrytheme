@@ -1,12 +1,12 @@
-# DevArt Gantry Theme for Joomla
+# DevArt Gantry Theme
 
 Minimal Gantry 5 site theme for Joomla 6, with a DevArt administrator hub for layouts, custom SCSS, and placing DevArt modules via Gantry Module Instance.
 
 ![Joomla](https://img.shields.io/badge/Joomla-6.x-blue)
 ![PHP](https://img.shields.io/badge/PHP-8.3%2B-green)
 ![Gantry](https://img.shields.io/badge/Gantry-5.6.4%2B-informational)
-![Release](https://img.shields.io/badge/Version-1.0.3-orange)
-![License](https://img.shields.io/badge/License-GPLv2%2B-red)
+![Release](https://img.shields.io/badge/Version-1.0.4-orange)
+![License](https://img.shields.io/badge/License-GPLv3%2B-red)
 
 ---
 
@@ -100,7 +100,7 @@ Package ID: `pkg_devartgantrytheme`
 1. Install **Gantry 5 Framework** 5.6.4+ if it is not already installed.
 2. Download the latest package:
 
-[`pkg_devartgantrytheme_v1.0.3.zip`](https://github.com/devartgr/joomla-devart-gantrytheme/releases/download/v1.0.3/pkg_devartgantrytheme_v1.0.3.zip)
+[`pkg_devartgantrytheme_v1.0.4.zip`](https://github.com/devartgr/devart-gantrytheme/releases/download/v1.0.4/pkg_devartgantrytheme_v1.0.4.zip)
 
 3. Install via **System → Install → Extensions**.
 4. Set a **DevArt Gantry Theme** style as default (or assign it to menu items).
@@ -112,11 +112,11 @@ Package ID: `pkg_devartgantrytheme`
 
 Joomla native updates use the package updateserver:
 
-`https://raw.githubusercontent.com/devartgr/joomla-devart-gantrytheme/main/update.xml`
+`https://raw.githubusercontent.com/devartgr/devart-gantrytheme/main/update.xml`
 
 Changelog feed:
 
-`https://raw.githubusercontent.com/devartgr/joomla-devart-gantrytheme/main/changelog.xml`
+`https://raw.githubusercontent.com/devartgr/devart-gantrytheme/main/changelog.xml`
 
 Always install the full `pkg_devartgantrytheme` ZIP — do not install the inner template or component ZIPs alone.
 
@@ -174,11 +174,14 @@ Copy a verified build to `releases/` only after local Herd smoke QA and VPS conf
 
 ## License
 
-GNU General Public License version 2 or later.
+GNU General Public License version 3 or later.
 
 ---
 
 ## Links
 
 - Product / support: [https://www.devart.gr](https://www.devart.gr)
-- GitHub: [https://github.com/devartgr/joomla-devart-gantrytheme](https://github.com/devartgr/joomla-devart-gantrytheme)
+- GitHub: [https://github.com/devartgr/devart-gantrytheme](https://github.com/devartgr/devart-gantrytheme)
+
+> DevArt is not affiliated with or endorsed by the Joomla! Project or Open Source Matters, Inc.
+> Joomla! is a registered trademark of Open Source Matters, Inc.

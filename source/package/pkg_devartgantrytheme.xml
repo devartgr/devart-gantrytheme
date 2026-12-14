@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="package" method="upgrade">
+	<name>PKG_DEVARTGANTRYTHEME</name>
+	<packagename>devartgantrytheme</packagename>
+	<author>DevArt</author>
+	<authorEmail>info@devart.gr</authorEmail>
+	<authorUrl>https://www.devart.gr</authorUrl>
+	<creationDate>2026-12-13</creationDate>
+	<copyright>(C) 2026 DevArt. All rights reserved.</copyright>
+	<license>GNU General Public License version 3 or later</license>
+	<version>1.0.4</version>
+	<description>PKG_DEVARTGANTRYTHEME_XML_DESCRIPTION</description>
+	<php_minimum>8.3.0</php_minimum>
+	<targetplatform name="joomla" version="6.*"/>
+	<files folder="packages">
+		<file type="template" id="g5_devartgantrytheme" client="site">g5_devartgantrytheme.zip</file>
+		<file type="component" id="com_devartgantrytheme">com_devartgantrytheme.zip</file>
+	</files>
+	<languages folder="language">
+		<language tag="en-GB">en-GB/en-GB.pkg_devartgantrytheme.ini</language>
+		<language tag="en-GB">en-GB/en-GB.pkg_devartgantrytheme.sys.ini</language>
+		<language tag="el-GR">el-GR/el-GR.pkg_devartgantrytheme.ini</language>
+		<language tag="el-GR">el-GR/el-GR.pkg_devartgantrytheme.sys.ini</language>
+		<language tag="fr-FR">fr-FR/fr-FR.pkg_devartgantrytheme.ini</language>
+		<language tag="fr-FR">fr-FR/fr-FR.pkg_devartgantrytheme.sys.ini</language>
+		<language tag="de-DE">de-DE/de-DE.pkg_devartgantrytheme.ini</language>
+		<language tag="de-DE">de-DE/de-DE.pkg_devartgantrytheme.sys.ini</language>
+		<language tag="es-ES">es-ES/es-ES.pkg_devartgantrytheme.ini</language>
+		<language tag="es-ES">es-ES/es-ES.pkg_devartgantrytheme.sys.ini</language>
+		<language tag="it-IT">it-IT/it-IT.pkg_devartgantrytheme.ini</language>
+		<language tag="it-IT">it-IT/it-IT.pkg_devartgantrytheme.sys.ini</language>
+		<language tag="pt-PT">pt-PT/pt-PT.pkg_devartgantrytheme.ini</language>
+		<language tag="pt-PT">pt-PT/pt-PT.pkg_devartgantrytheme.sys.ini</language>
+	</languages>
+	<updateservers>
+		<server type="extension" priority="1" name="DevArt Gantry Theme">https://raw.githubusercontent.com/devartgr/devart-gantrytheme/main/update.xml</server>
+	</updateservers>
+</extension>
