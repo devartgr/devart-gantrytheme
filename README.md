@@ -5,7 +5,7 @@ Minimal Gantry 5 site theme for Joomla 6, with a DevArt administrator hub for la
 ![Joomla](https://img.shields.io/badge/Joomla-6.x-blue)
 ![PHP](https://img.shields.io/badge/PHP-8.3%2B-green)
 ![Gantry](https://img.shields.io/badge/Gantry-5.6.4%2B-informational)
-![Release](https://img.shields.io/badge/Version-1.0.4-orange)
+![Release](https://img.shields.io/badge/Version-1.0.5-orange)
 ![License](https://img.shields.io/badge/License-GPLv3%2B-red)
 
 ---
@@ -82,6 +82,8 @@ DevArt Gantry Theme **1.0.0** is the first **stable public** release.
 
 After install or SCSS changes: Gantry → open the theme style → **Styles** → **Recompile CSS**.
 
+Saving Custom SCSS requires component permission `core.edit`. Anyone with that permission can change the theme SCSS that Gantry compiles into site CSS; grant it only to trusted administrators (comparable to trusting Super Users with site templates).
+
 ---
 
 ## Package Contents
@@ -100,7 +102,7 @@ Package ID: `pkg_devartgantrytheme`
 1. Install **Gantry 5 Framework** 5.6.4+ if it is not already installed.
 2. Download the latest package:
 
-[`pkg_devartgantrytheme_v1.0.4.zip`](https://github.com/devartgr/devart-gantrytheme/releases/download/v1.0.4/pkg_devartgantrytheme_v1.0.4.zip)
+[`pkg_devartgantrytheme_v1.0.5.zip`](https://github.com/devartgr/devart-gantrytheme/releases/download/v1.0.5/pkg_devartgantrytheme_v1.0.5.zip)
 
 3. Install via **System → Install → Extensions**.
 4. Set a **DevArt Gantry Theme** style as default (or assign it to menu items).

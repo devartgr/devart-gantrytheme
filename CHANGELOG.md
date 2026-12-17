@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.5 — 2026-12-17
+
+- Replace deprecated `getQuery(true)` with `createQuery()` in administrator `StatusHelper` (GT-01)
+- Document that Custom SCSS save requires `core.edit` and is equivalent to trusting site CSS
+
 ## 1.0.4 — 2026-12-14
 
 - Relicensed first-party code to GNU GPL version 3 or later (`GPL-3.0-or-later`)

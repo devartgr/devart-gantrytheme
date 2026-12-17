@@ -3,13 +3,10 @@
     <changelog>
         <element>pkg_devartgantrytheme</element>
         <type>package</type>
-        <version>1.0.4</version>
+        <version>1.0.5</version>
         <change>
-            <item>First-party code licensed under GNU GPL version 3 or later (GPL-3.0-or-later)</item>
-            <item>Full GPL-3.0 license text shipped in the package ZIP and every inner extension ZIP</item>
-            <item>Update/info/changelog URLs use the renamed GitHub repository devart-gantrytheme</item>
-            <item>Administrator dashboard GitHub, JED and Demo hub cards with support note</item>
-            <item>Nullable Gantry type in includes/gantry.php; joomla.asset.json version 1.0.4</item>
+            <item>Replace deprecated getQuery(true) with createQuery() in StatusHelper (GT-01)</item>
+            <item>Document Custom SCSS core.edit trust for site CSS in README</item>
         </change>
         <note>
             <item>Requires Joomla 6.0+ and PHP 8.3+</item>
